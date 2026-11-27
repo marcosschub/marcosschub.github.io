@@ -1,1 +1,618 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portafolio de desarrollo Full-Stack - Java, Spring Boot, Angular y TypeScript."
+    />
+    <title>Marcos Schub | Desarrollador Full-Stack</title>
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar container">
+        <a href="#" class="logo">MS.</a>
+        <ul class="nav-links">
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#stack">Stack</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        <button id="theme-toggle" class="btn-icon" aria-label="Cambiar tema">
+          <svg
+            class="icon icon-sun"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg
+            class="icon icon-moon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </nav>
+    </header>
 
+    <main>
+      <!-- Hero / Presentación -->
+      <section id="hero" class="hero container">
+        <div class="hero-content">
+          <p class="hero-tag">Desarrollador Full-Stack</p>
+          <h1>Hola, soy Marcos Leonel Schub.</h1>
+          <p class="hero-desc">
+            Construyo aplicaciones web escalables con Java, Spring Boot y
+            Angular, enfocadas en arquitectura limpia y buena experiencia de
+            usuario.
+          </p>
+          <div class="hero-actions">
+            <a href="#proyectos" class="btn btn-primary">Ver proyectos</a>
+            <a
+              href="assets/docs/cv-marcos-schub.pdf"
+              class="btn btn-outline"
+              target="_blank"
+              rel="noopener"
+            >
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              Descargar CV
+            </a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img
+            src="assets/img/avatar.webp"
+            alt="Retrato de Marcos Schub"
+            width="240"
+            height="240"
+          />
+        </div>
+      </section>
+
+      <section id="sobre-mi" class="section container">
+        <h2 class="section-title section-title-divided">Sobre mí</h2>
+
+        <div class="about-grid">
+          <div class="about-bio">
+            <p>
+              Desarrollador Full-Stack enfocado en la construcción de
+              aplicaciones web robustas y escalables con Java, Spring Boot y
+              Angular, aplicando arquitectura limpia, seguridad basada en JWT y
+              diseño relacional en PostgreSQL y MySQL.
+            </p>
+            <p>
+              Cuento con experiencia en el ciclo completo de desarrollo de
+              software: desde el análisis de requerimientos, modelado UML y
+              arquitectura C4 hasta la implementación de APIs RESTful y flujos
+              de trabajo ágiles bajo Scrum y Kanban.
+            </p>
+            <p>
+              Mientras estudiaba desarrollo de software, trabajé
+              en entornos de atención al publico como barista en un restaurant
+              o de operario en YPF, aportando un enfoque dinamico, organizado y 
+              orientado al trabajo colaborativo.
+            </p>
+          </div>
+
+          <aside class="education-card">
+            <h3 class="education-header">
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+              <span>Educación</span>
+            </h3>
+
+            <ul class="education-list">
+              <li class="education-item">
+                <h4>Tecnicatura Universitaria en Programación</h4>
+                <p>Universidad Tecnológica Nacional (UTN) &middot; 2025 - 2027</p>
+              </li>
+              <li class="education-item">
+                <h4>Facultad de ingeniería en informática</h4>
+                <p>Universidad Nacional de Mar del Plata &middot; 2018 - 2023</p>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Proyectos Destacados -->
+      <section id="proyectos" class="section container">
+        <h2 class="section-title">Proyectos Destacados</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-image">
+              <img
+                src="assets/img/proyecto-voy.webp"
+                alt="Vista previa de la plataforma Voy 2.0"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-content">
+              <h3>Voy 2.0</h3>
+              <p>
+                Plataforma integral de gestión de eventos y emisión de entradas
+                con validación por código QR.
+              </p>
+              <ul class="tech-tags">
+                <li>Java 21</li>
+                <li>Spring Boot</li>
+                <li>Angular</li>
+                <li>PostgreSQL</li>
+              </ul>
+              <div class="project-links">
+                <a
+                  href="https://github.com/marcosschub/Voy"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  <svg
+                    class="icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
+                    ></path>
+                  </svg>
+                  Código
+                </a>
+                <a href="#" target="_blank" rel="noopener">
+                  <svg
+                    class="icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+                    ></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                  Demo
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Stack Tecnológico y Skills -->
+      <section id="stack" class="section container">
+        <h2 class="section-title">Stack & Skills</h2>
+
+        <div class="stack-columns">
+          <!-- Columna Izquierda -->
+          <div class="stack-column">
+            <article class="stack-card">
+              <h3 class="stack-card-title">LANGUAGES</h3>
+              <ul class="skill-badges">
+                <li class="skill-badge">
+                  <span class="badge-icon">
+                    <img
+                      src="assets/icons/tech/java.svg"
+                      alt=""
+                      width="16"
+                      height="16"
+                    />
+                  </span>
+                  <span>Java</span>
+                </li>
+                <li class="skill-badge">
+                  <span class="badge-icon">
+                    <img
+                      src="assets/icons/tech/typescript.svg"
+                      alt=""
+                      width="16"
+                      height="16"
+                    />
+                  </span>
+                  <span>TypeScript</span>
+                </li>
+                <li class="skill-badge">
+                  <span class="badge-icon">
+                    <img
+                      src="assets/icons/tech/javascript.svg"
+                      alt=""
+                      width="16"
+                      height="16"
+                    />
+                  </span>
+                  <span>JavaScript</span>
+                </li>
+                <li class="skill-badge">
+                  <span class="badge-icon">
+                    <img
+                      src="assets/icons/tech/c.svg"
+                      alt=""
+                      width="16"
+                      height="16"
+                    />
+                  </span>
+                  <span>C</span>
+                </li>
+                <li class="skill-badge">
+                  <span class="badge-icon">
+                    <img
+                      src="assets/icons/tech/bash.svg"
+                      alt=""
+                      width="16"
+                      height="16"
+                    />
+                  </span>
+                  <span>Bash</span>
+                </li>
+              </ul>
+            </article>
+
+            <article class="stack-card">
+              <h3 class="stack-card-title">FRAMEWORKS & LIBRARIES</h3>
+              <ul class="skill-badges">
+                <li class="skill-badge">
+                  <span class="badge-icon">
+                    <img
+                      src="assets/icons/tech/spring.svg"
+                      alt=""
+                      width="16"
+                      height="16"
+                    />
+                  </span>
+                  <span>Spring Boot</span>
+                </li>
+                <li class="skill-badge">
+                  <span class="badge-icon">
+                    <img
+                      src="assets/icons/tech/hibernate.svg"
+                      alt=""
+                      width="16"
+                      height="16"
+                    />
+                  </span>
+                  <span>Spring Data JPA / Hibernate</span>
+                </li>
+                <li class="skill-badge">
+                  <span class="badge-icon">
+                    <img
+                      src="assets/icons/tech/jwt.svg"
+                      alt=""
+                      width="16"
+                      height="16"
+                    />
+                  </span>
+                  <span>Spring Security (JWT)</span>
+                </li>
+                <li class="skill-badge">
+                  <span class="badge-icon">
+                    <img
+                      src="assets/icons/tech/angular.svg"
+                      alt=""
+                      width="16"
+                      height="16"
+                    />
+                  </span>
+                  <span>Angular</span>
+                </li>
+                <li class="skill-badge">
+                  <span class="badge-icon">
+                    <img
+                      src="assets/icons/tech/nodejs.svg"
+                      alt=""
+                      width="16"
+                      height="16"
+                    />
+                  </span>
+                  <span>Node.js</span>
+                </li>
+                <li class="skill-badge">
+                  <span class="badge-icon">
+                    <img
+                      src="assets/icons/tech/html5.svg"
+                      alt=""
+                      width="16"
+                      height="16"
+                    />
+                  </span>
+                  <span>HTML5</span>
+                </li>
+                <li class="skill-badge">
+                  <span class="badge-icon">
+                    <img
+                      src="assets/icons/tech/css3.svg"
+                      alt=""
+                      width="16"
+                      height="16"
+                    />
+                  </span>
+                  <span>CSS3</span>
+                </li>
+              </ul>
+            </article>
+
+            <article class="stack-card">
+              <h3 class="stack-card-title">DATABASES</h3>
+              <ul class="skill-badges">
+                <li class="skill-badge">
+                  <span class="badge-icon">
+                    <img
+                      src="assets/icons/tech/postgresql.svg"
+                      alt=""
+                      width="16"
+                      height="16"
+                    />
+                  </span>
+                  <span>PostgreSQL</span>
+                </li>
+                <li class="skill-badge">
+                  <span class="badge-icon">
+                    <img
+                      src="assets/icons/tech/mysql.svg"
+                      alt=""
+                      width="16"
+                      height="16"
+                    />
+                  </span>
+                  <span>MySQL</span>
+                </li>
+                <li class="skill-badge">
+                  <span class="badge-icon">
+                    <img
+                      src="assets/icons/tech/supabase.svg"
+                      alt=""
+                      width="16"
+                      height="16"
+                    />
+                  </span>
+                  <span>Supabase</span>
+                </li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- Columna Derecha -->
+          <div class="stack-column">
+            <article class="stack-card">
+              <h3 class="stack-card-title">TOOLS</h3>
+              <ul class="skill-badges">
+                <li class="skill-badge">
+                  <span class="badge-icon">
+                    <img
+                      src="assets/icons/tech/git.svg"
+                      alt=""
+                      width="16"
+                      height="16"
+                    />
+                  </span>
+                  <span>Git</span>
+                </li>
+                <li class="skill-badge">
+                  <span class="badge-icon">
+                    <img
+                      src="assets/icons/tech/docker.svg"
+                      alt=""
+                      width="16"
+                      height="16"
+                    />
+                  </span>
+                  <span>Docker</span>
+                </li>
+                <li class="skill-badge">
+                  <span class="badge-icon">
+                    <img
+                      src="assets/icons/tech/vscode.svg"
+                      alt=""
+                      width="16"
+                      height="16"
+                    />
+                  </span>
+                  <span>Visual Studio Code</span>
+                </li>
+                <li class="skill-badge">
+                  <span class="badge-icon">
+                    <img
+                      src="assets/icons/tech/intellij.svg"
+                      alt=""
+                      width="16"
+                      height="16"
+                    />
+                  </span>
+                  <span>IntelliJ IDEA</span>
+                </li>
+                <li class="skill-badge">
+                  <span class="badge-icon">
+                    <img
+                      src="assets/icons/tech/postman.svg"
+                      alt=""
+                      width="16"
+                      height="16"
+                    />
+                  </span>
+                  <span>Postman</span>
+                </li>
+                <li class="skill-badge">
+                  <span class="badge-icon">
+                    <img
+                      src="assets/icons/tech/swagger.svg"
+                      alt=""
+                      width="16"
+                      height="16"
+                    />
+                  </span>
+                  <span>Swagger / OpenAPI</span>
+                </li>
+                <li class="skill-badge">
+                  <span class="badge-icon">
+                    <img
+                      src="assets/icons/tech/jira.svg"
+                      alt=""
+                      width="16"
+                      height="16"
+                    />
+                  </span>
+                  <span>Jira</span>
+                </li>
+              </ul>
+            </article>
+
+            <article class="stack-card">
+              <h3 class="stack-card-title">DESIGN AND DOCUMENTATION</h3>
+              <ul class="skill-badges">
+                <li class="skill-badge"><span>UML</span></li>
+                <li class="skill-badge"><span>C4 model</span></li>
+                <li class="skill-badge"><span>Use cases</span></li>
+                <li class="skill-badge"><span>Impact mapping</span></li>
+                <li class="skill-badge"><span>IcePanel</span></li>
+                <li class="skill-badge"><span>PlantUML / Mermaid</span></li>
+              </ul>
+            </article>
+
+            <article class="stack-card">
+              <h3 class="stack-card-title">PRACTICES</h3>
+              <ul class="skill-badges">
+                <li class="skill-badge"><span>REST APIs</span></li>
+                <li class="skill-badge"><span>Requirements analysis</span></li>
+                <li class="skill-badge"><span>Manual testing</span></li>
+                <li class="skill-badge"><span>Kanban</span></li>
+                <li class="skill-badge"><span>Scrum</span></li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contacto -->
+      <section id="contacto" class="section container contact-section">
+        <h2 class="section-title">Contacto</h2>
+        <p>
+          ¿Tienes una propuesta o quieres charlar sobre desarrollo? Escríbeme
+          directamente.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:tu-email@ejemplo.com" class="btn btn-primary">
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+            Enviar correo
+          </a>
+          <a
+            href="https://github.com/marcosschub"
+            target="_blank"
+            rel="noopener"
+            class="btn btn-outline"
+          >
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
+              ></path>
+            </svg>
+            GitHub
+          </a>
+          <a
+            href="https://linkedin.com/in/marcos-schub/"
+            target="_blank"
+            rel="noopener"
+            class="btn btn-outline"
+          >
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+              ></path>
+              <rect width="4" height="12" x="2" y="9"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+            LinkedIn
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer container">
+      <p>&copy; 2026 Marcos Schub. Construido con HTML y CSS puro.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
